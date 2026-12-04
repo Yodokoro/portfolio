@@ -24,7 +24,7 @@ window.SITE = {
     { title: "アセットについてのお問い合わせ", body: "BOOTHのショップページから、ユーザーメッセージでお送りください。", label: "BOOTHショップへ", url: "https://yodokoro.booth.pm/" },
     {
       title: "World Creators Index（WCI）経由のご依頼",
-      body: "ヨドコロちゃんは、VRChatワールド制作の斡旋団体「World Creators Index（WCI）」のメンバーです。ギミック制作のご依頼は、WCIからも受け付けています。",
+      body: "ヨドコロちゃんは、VRChatワールド制作の斡旋団体「World Creators Index（WCI）」のメンバーです。ギミック制作のご相談や実現可能性の確認、お見積もりなど、複数の所属クリエイターからお話を聞ける場となっておりますので、ワールドのことで誰に相談すればいいかわからないという方は是非お気軽にDiscordからご参加ください！",
       wide: true,
       links: [
         { label: "WCI公式サイト", url: "https://joejanome0924.wixsite.com/vrc-wci-info" },
