@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b2b2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<title>生チョコ教団 | ヨドコロちゃんの活動記録</title>
+<meta name="description" content="VRChatのワールドギミック・アバターギミックを作るヨドコロちゃん（生チョコ教団）のポートフォリオ。企業案件、個人案件、個人制作のゲームワールド、BOOTHアセットをまとめています。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="生チョコ教団 | ヨドコロちゃんの活動記録">
+<meta property="og:description" content="VRChatのワールドギミック・アバターギミックを作るヨドコロちゃんのポートフォリオ。">
+<meta property="og:image" content="assets/img/site/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/site/logo.webp">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="." data-page="home">
+<header id="site-header"></header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg"><img src="assets/img/site/hero.webp" alt="" onerror="this.remove()"></div>
+    <div class="container">
+      <img class="hero-logo" src="assets/img/site/logo.webp" alt="生チョコ教団ロゴ" width="148" height="148" onerror="this.style.visibility='hidden'">
+      <div>
+        <h1 id="hero-title">生チョコ教団</h1>
+        <p class="catch">ヨドコロちゃんの活動記録</p>
+      </div>
+    </div>
+    <svg class="hero-drip" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 18 C60 18 70 40 110 40 C150 40 150 14 210 14 C250 14 260 30 300 30 C330 30 330 10 390 10 L470 10 C520 10 520 44 565 44 C610 44 600 16 660 16 C720 16 720 28 770 28 C800 28 810 8 870 8 C930 8 920 36 965 36 C1005 36 1000 12 1060 12 C1110 12 1120 24 1160 24 C1180 24 1190 20 1200 20 L1200 46 L0 46 Z"/></svg>
+  </section>
+
+  <section class="section container" id="about" aria-labelledby="about-title">
+    <div class="about">
+      <div class="about-photo"><img src="assets/img/site/profile.webp" alt="ヨドコロちゃんのアバター" loading="lazy" onerror="this.remove()"></div>
+      <div class="about-body">
+        <h2 class="section-title" id="about-title">ヨドコロちゃんについて</h2>
+        <div id="about-text" style="margin-top:16px"></div>
+        <ul class="skill-list" id="skills" aria-label="得意なこと"></ul>
+        <div id="about-sns"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="featured" aria-labelledby="featured-title">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="featured-title">代表作</h2>
+        <p class="section-lead">企業・イベントのお仕事と、反響の大きかった作品です。</p>
+      </div>
+      <a class="more-link" href="works/index.html">すべての作品を見る</a>
+    </div>
+    <div class="featured cards" id="featured-list"></div>
+  </section>
+
+  <section class="section container" id="recent" aria-labelledby="recent-title">
+    <div class="section-head">
+      <div>
+        <h2 class="section-title" id="recent-title">最近の活動</h2>
+        <p class="section-lead">新しいものから順に並べています。</p>
+      </div>
+      <a class="more-link" href="works/index.html?view=timeline">年表をすべて見る</a>
+    </div>
+    <div id="recent-list"></div>
+    <div class="section-more"><a class="link-btn" data-internal href="works/index.html?view=timeline">もっと見る</a></div>
+  </section>
+
+  <section class="section container" id="contact" aria-labelledby="contact-title">
+    <div class="section-head"><h2 class="section-title" id="contact-title">コンタクト</h2></div>
+    <div class="contact-grid" id="contact-list"></div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<noscript><p>このサイトの表示にはJavaScriptが必要です。</p></noscript>
+<script src="assets/js/site-data.js"></script>
+<script src="assets/js/works-data.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
