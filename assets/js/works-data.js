@@ -88,6 +88,76 @@ window.WORKS = [
     "note": "BOOTHのクレジット：ギミック制作 ヨドコロちゃん／サムネイル 蒼羽ニノ様／原案 だめこ様"
   },
   {
+    "id": "bottle-sort-puzzle",
+    "title": "ヨドコロちゃんのボトルソートパズル",
+    "kind": "asset",
+    "category": "world",
+    "date": "2026-03-03",
+    "client": [],
+    "summary": "ボトルの中の色を並べ替える「カラーソートライク」なパズルゲームを、VRChatワールドに置いて遊べるようにするギミック。ワールド制作者向けのアセットです。",
+    "role": [
+      "企画・制作",
+      "PV制作"
+    ],
+    "tech": [
+      "Udon"
+    ],
+    "results": [
+      "サンプルワールドで実際に遊べる"
+    ],
+    "thumb": "works/bottle-sort-puzzle.jpg",
+    "gallery": [
+      "works/bottle-sort-puzzle-2.jpg",
+      "works/bottle-sort-puzzle-3.jpg"
+    ],
+    "youtube": "vfLoRHFv7Fo",
+    "links": [
+      {
+        "label": "BOOTH",
+        "url": "https://yodokoro.booth.pm/items/8014769"
+      },
+      {
+        "label": "サンプルワールド",
+        "url": "https://vrchat.com/home/world/wrld_4304e71c-0dbf-4f20-9956-b0a7046dae58/info"
+      }
+    ],
+    "note": "BOOTHの商品ページから下書き（2026-12-04）。価格 ¥500"
+  },
+  {
+    "id": "anomaly-loop-maker",
+    "title": "ヨドコロちゃんの異変ループメーカー",
+    "kind": "asset",
+    "category": "world",
+    "date": "2025-09-19",
+    "client": [],
+    "summary": "「8番ライク」な異変探しゲームワールドを作るためのギミック。無限に繰り返すリミナルスペースを構築できます。",
+    "role": [
+      "企画・制作"
+    ],
+    "tech": [
+      "Udon"
+    ],
+    "results": [
+      "サンプルワールドで動作を体験できる"
+    ],
+    "thumb": "works/anomaly-loop-maker.jpg",
+    "gallery": [
+      "works/anomaly-loop-maker-2.jpg",
+      "works/anomaly-loop-maker-4.jpg"
+    ],
+    "links": [
+      {
+        "label": "BOOTH",
+        "url": "https://yodokoro.booth.pm/items/7437038"
+      },
+      {
+        "label": "サンプルワールド",
+        "url": "https://vrchat.com/home/world/wrld_3b04ea30-017e-49f1-a4d0-ee0c52c69166/info"
+      }
+    ],
+    "note": "BOOTHの商品ページから下書き（2026-12-04）。価格 ¥800"
+  },
+  {
     "id": "permission-controller",
     "title": "ヨドコロちゃんの権限コントローラー",
     "kind": "asset",
@@ -562,6 +632,37 @@ window.WORKS = [
         "url": "https://x.com/Yodokor0/status/1465979682193510411"
       }
     ]
+  },
+  {
+    "id": "strict-mosaic-shader",
+    "title": "【無料】規約遵守モザイクシェーダー Strict Mosaic Shader",
+    "kind": "asset",
+    "category": "shader",
+    "date": "2021-10-22",
+    "client": [],
+    "summary": "画面上の指定した範囲に、指定したブロックサイズのモザイクをかけるシェーダー。Skeb・DLsiteの規定値（「最小◯px以上かつ長辺の◯%以上」）をそのまま入力して設定できるのが特徴。VRChat・ChilloutVR・バーチャルモーションキャプチャーなど、Unityのビルトインパイプラインで動作します。",
+    "role": [
+      "企画・制作"
+    ],
+    "tech": [
+      "シェーダー"
+    ],
+    "results": [
+      "DLSiteのゲームやfantia動画での活用実績多数"
+    ],
+    "thumb": "works/strict-mosaic-shader.jpg",
+    "gallery": [
+      "works/strict-mosaic-shader-2.jpg",
+      "works/strict-mosaic-shader-3.jpg",
+      "works/strict-mosaic-shader-4.jpg"
+    ],
+    "links": [
+      {
+        "label": "BOOTH",
+        "url": "https://yodokoro.booth.pm/items/3370660"
+      }
+    ],
+    "note": "BOOTHの商品ページから下書き（2026-12-04）。無料＋支援版¥500。審査通過は保証しない旨をBOOTHに記載"
   },
   {
     "id": "vket6-akihabara",
