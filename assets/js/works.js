@@ -52,8 +52,9 @@
 
     const kindInfo = U.KINDS[state.kind];
     document.getElementById("page-title").textContent = state.view === "timeline" ? "年表" : "作品一覧";
-    document.getElementById("page-lead").textContent = kindInfo ? kindInfo.desc + "です。"
-      : state.view === "timeline" ? "これまでの活動を年ごとに並べています。" : "企業案件も個人案件も、同じ形でまとめています。";
+    const lead = document.getElementById("page-lead");
+    lead.textContent = kindInfo ? kindInfo.desc + "です。" : state.view === "timeline" ? "これまでの活動を年ごとに並べています。" : "";
+    lead.hidden = !lead.textContent;
     document.title = (state.view === "timeline" ? "年表" : "作品一覧") + " | 生チョコ教団";
     document.querySelectorAll(".nav a").forEach((a) => {
       const h = a.getAttribute("href");

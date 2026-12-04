@@ -22,17 +22,21 @@ window.WORKS = [
       "ワールド制作"
     ],
     "tech": [
-      "Udon",
-      "ネットワーク同期"
+      "Udon"
     ],
     "results": [
       "公開告知ポストに3,200件以上のいいね",
       "同期技術の解説記事をQiitaで公開"
     ],
-    "thumb": "works/sungoi-chameleon.jpg",
+    "thumb": "works/sungoi-chameleon-logo.png",
+    "gallery": [
+      "works/sungoi-chameleon.jpg",
+      "works/sungoi-chameleon-1.png"
+    ],
+    "youtube": "PDRQh2A9gmg",
     "links": [
       {
-        "label": "VRChatで遊ぶ",
+        "label": "ワールド",
         "url": "https://vrchat.com/home/world/wrld_d719de93-ca54-49b3-a420-c196023e6c21/info"
       },
       {
@@ -100,19 +104,17 @@ window.WORKS = [
     "results": [
       "「アバター改変なんもわからん集会」で採用"
     ],
-    "thumb": "works/permission-controller.webp",
+    "thumb": "works/permission-controller-4.jpg",
     "gallery": [
       "works/permission-controller-2.jpg",
-      "works/permission-controller-3.jpg",
-      "works/permission-controller-4.jpg"
+      "works/permission-controller-3.jpg"
     ],
     "links": [
       {
         "label": "BOOTH",
         "url": "https://yodokoro.booth.pm/items/7174370"
       }
-    ],
-    "featured": 6
+    ]
   },
   {
     "id": "meditation-supporter",
@@ -133,6 +135,7 @@ window.WORKS = [
       "イベント「VRC瞑想会」での経験から着想"
     ],
     "thumb": "works/meditation-supporter.webp",
+    "youtube": "wj-P5vnk8jI",
     "links": [
       {
         "label": "BOOTH",
@@ -263,8 +266,7 @@ window.WORKS = [
       "ギミック付きプロップ実装"
     ],
     "tech": [
-      "Udon",
-      "Unity"
+      "Udon"
     ],
     "results": [
       "17000人以上のVisitsを記録する盛況"
@@ -282,6 +284,40 @@ window.WORKS = [
       }
     ],
     "featured": 1
+  },
+  {
+    "id": "fululu",
+    "title": "フレンチメイドカフェ ふる〜る",
+    "kind": "individual",
+    "category": "world",
+    "date": "2023-06-08",
+    "dateLabel": "営業開始",
+    "client": [
+      "フレンチメイドカフェ ふる〜る"
+    ],
+    "summary": "メイドカフェコンセプトのVRChatイベント向けに、オムライスにケチャップでお絵描きするギミックを制作させていただきました。メイドカフェ「HoneySweet」向けに以前作ったものをベースに、LateJoinerへの同期機能を追加した強化版となっています。",
+    "role": [
+      "ギミック制作"
+    ],
+    "tech": [
+      "Udon"
+    ],
+    "results": [
+      "パーティクルを使ったケチャップ描写とネットワーク同期の完全両立"
+    ],
+    "thumb": "works/fululu-logo.jpg",
+    "gallery": [
+      "works/fululu-1.jpg",
+      "works/fululu-2.jpg",
+      "works/fululu-3.jpg",
+      "works/fululu-4.jpg"
+    ],
+    "links": [
+      {
+        "label": "ふる～る公式X",
+        "url": "https://x.com/maid_fululu"
+      }
+    ]
   },
   {
     "id": "sweets-maker",
@@ -568,18 +604,17 @@ window.WORKS = [
       "企画・制作"
     ],
     "tech": [
-      "Udon",
-      "Persistence"
+      "Udon"
     ],
     "results": [
       "マッチングワールドでの採用をきっかけに一般公開",
       "v2.0でアバタースケーリング、v3.0でPersistence（セーブ）に対応"
     ],
-    "thumb": "works/tag-marker.webp",
+    "thumb": "works/tag-marker-1.png",
     "gallery": [
-      "works/tag-marker-2.jpg",
-      "works/tag-marker-3.jpg",
-      "works/tag-marker-4.jpg"
+      "works/tag-marker-2.png",
+      "works/tag-marker-3.png",
+      "works/tag-marker-4.png"
     ],
     "links": [
       {
@@ -587,7 +622,7 @@ window.WORKS = [
         "url": "https://yodokoro.booth.pm/items/3109716"
       }
     ],
-    "featured": 8
+    "featured": 6
   },
   {
     "id": "continental-weapon-testing-area",
@@ -613,7 +648,12 @@ window.WORKS = [
       "WCI経由でのご依頼",
       "副産物の「ホロスコープシェーダー」を依頼者の許可を得てBOOTHで販売"
     ],
-    "thumb": "",
+    "thumb": "works/cwta-1.png",
+    "gallery": [
+      "works/cwta-2.png",
+      "works/cwta-3.png",
+      "works/cwta-4.png"
+    ],
     "links": [
       {
         "label": "ワールド",
@@ -658,6 +698,7 @@ window.WORKS = [
         "label": "BOOTH",
         "url": "https://yodokoro.booth.pm/items/2657402"
       }
-    ]
+    ],
+    "featured": 8
   }
 ];
